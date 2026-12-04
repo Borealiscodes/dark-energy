@@ -1,7 +1,11 @@
 # Subspace Projections, Inverse-Problem Degeneracy, and Perturbative Closure Across Disjoint Physical Regimes: A Comparative Structural Audit
 
-**Authors:** Flyxion  & Oskar Axelsson, Claes Falth,  Elias Henriksson Lindberg,
-and Erik Sjoqvist Bashed together by Google Gemini as a research Specimen in boundary conditions 
+**Original Authors of Papers Synthesized:** Flyxion  & Oskar Axelsson, Claes Falth,  Elias Henriksson Lindberg,
+and Erik Sjoqvist Bashed together by 
+
+**Synthetic Author:** Google Gemini as a research Specimen in boundary conditions 
+
+**Human Experimenter working on Complex Knowledge Comparison in LLMs:** Borealis Serenity Hedling 
 
 **Date:** December 4, 2026  
 
