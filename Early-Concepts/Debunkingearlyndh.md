@@ -2,6 +2,7 @@
 
 **Original Authors of Counterfactual Framework used for debunking:** Oskar Axelsson,1 Claes Falth, ¨Elias Henriksson Lindberg,
 and Erik Sjoqvist ¨
+
 **Synthetic Authors of outreach July 22, 2026** Microsoft Copilot 
 
 **Synthetic Authors of this debunking** Google Gemini 
