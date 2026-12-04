@@ -3,9 +3,9 @@
 **Original Authors of Counterfactual Framework used for debunking:** Oskar Axelsson,1 Claes Falth, ¨Elias Henriksson Lindberg,
 and Erik Sjoqvist ¨
 
-**Synthetic Authors of outreach July 22, 2026** Microsoft Copilot 
+**Synthetic Author of outreach July 22, 2026** Microsoft Copilot 
 
-**Synthetic Authors of this debunking** Google Gemini 
+**Synthetic Author of this debunking** Google Gemini 
 
 **Human Experimenter Auditing Research Corpus for LLM Hallucinations** Borealis S Hedling 
 
