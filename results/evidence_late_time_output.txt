@@ -1,0 +1,13 @@
+run                              ln Z      +/-       ln B
+cpl_narrow_late               -827.23     0.22 +0.24 +/- 0.30
+cpl_paper_late                -829.04     0.24 -1.57 +/- 0.32
+lcdm_paper_late               -827.47     0.21 +0.00 +/- 0.30
+qcd_lna_narrow_late           -827.08     0.20 +0.39 +/- 0.29
+qcd_lna_paper_late            -827.72     0.21 -0.25 +/- 0.29
+qcd_z_narrow_late             -826.65     0.20 +0.82 +/- 0.29
+qcd_z_paper_late              -827.82     0.22 -0.35 +/- 0.30
+
+Prior-volume check (narrow minus paper):
+  cpl        delta ln Z = +1.81 ; expected from volume = +1.90
+  qcd_lna    delta ln Z = +0.64 ; expected from volume = +1.47
+  qcd_z      delta ln Z = +1.17 ; expected from volume = +0.91

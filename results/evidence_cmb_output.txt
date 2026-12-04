@@ -1,0 +1,10 @@
+Evidence with the CMB included (Planck 2018 low-l, high-l lite TTTEEE, lensing; DESI DR2 BAO; DES-Dovekie SN)
+Wide prior boxes. Reduced PolyChord settings: nlive 10 per dimension, num_repeats 2 per dimension, l_max_scalars 2600.
+Extracted Dec 4, 2026 with extract_evidence.py cfg_fast chains.
+
+run                              ln Z      +/-       ln B
+lcdm_paper_all                -1351.80     0.56 +0.00 +/- 0.79
+cpl_paper_all                 -1351.73     0.54 +0.07 +/- 0.78
+qcd_z_paper_all               -1350.68     0.51 +1.12 +/- 0.76
+
+Not run at the CMB level: narrow boxes (cpl, qcd_z), qcd_lna.

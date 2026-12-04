@@ -1,6 +1,10 @@
 # QCD Vacuum Dark Energy: Technical Assessment
 
-**Status: work in progress.** This repository contains an independent technical assessment of an evolving-dark-energy model motivated by the QCD vacuum, together with the scripts, model modifications, configuration files, and selected results used to investigate its background evolution, observational fits, and perturbative closure. Results and interpretations may change as tests are extended.
+[Identifiability and Perturbation Closure in a QCD Vacuum Dark Energy Model](https://standardgalactic.github.io/dark-energy/qcd_vacuum_dark_energy_identifiability.pdf)
+
+* [Why QCD Dark Energy Models Fail](https://standardgalactic.github.io/dark-energy/)
+
+This repository contains an independent technical assessment of an evolving-dark-energy model motivated by the QCD vacuum, together with the scripts, model modifications, configuration files, and selected results used to investigate its background evolution, observational fits, and perturbative closure. Results and interpretations may change as tests are extended.
 
 The central questions concern whether the proposed vacuum-response prescription is independently identifiable from phenomenological dark-energy parametrizations, whether its approximations hold over the fitted redshift range, and whether its perturbations admit a physically justified closure. Numerical agreement at the homogeneous-background level is not, by itself, evidence of a complete perturbative theory.
 

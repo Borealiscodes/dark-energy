@@ -14,6 +14,7 @@ import glob
 import math
 import os
 import re
+import subprocess
 import sys
 
 import yaml
@@ -32,6 +33,17 @@ def read_stats(outprefix):
     return None
 
 
+def is_running(cfg_file):
+    """True while a cobaya-run process for this config is alive. PolyChord rewrites its
+    .stats file at every update, so the file alone does not show that a run has finished."""
+    try:
+        out = subprocess.run(["pgrep", "-f", "cobaya-run.*" + os.path.basename(cfg_file)],
+                             capture_output=True, text=True).stdout.split()
+    except OSError:
+        return False
+    return len(out) > 0
+
+
 def box_volume(info):
     v = 0.0
     for name, p in info["params"].items():
@@ -46,11 +58,17 @@ for f in sorted(glob.glob(os.path.join(cfg_dir, "*.yaml"))):
     info = yaml.safe_load(open(f))
     key = os.path.basename(f)[:-5]
     st = read_stats(info["output"])
-    rows[key] = dict(stats=st, logvol=box_volume(info))
+    running = is_running(f)
+    rows[key] = dict(stats=None if running else st, partial=st if running else None,
+                     running=running, logvol=box_volume(info))
 
 ref = next((v["stats"] for k, v in rows.items() if k.startswith("lcdm") and v["stats"]), None)
 print("%-24s %12s %8s %10s" % ("run", "ln Z", "+/-", "ln B"))
 for k, v in rows.items():
+    if v["running"]:
+        part = "" if v["partial"] is None else "  (partial log Z %.2f, not a result)" % v["partial"][0]
+        print("%-24s %12s%s" % (k, "running", part))
+        continue
     if v["stats"] is None:
         print("%-24s %12s" % (k, "missing"))
         continue
